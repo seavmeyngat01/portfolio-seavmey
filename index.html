@@ -376,20 +376,15 @@
         @media (max-width: 768px) {
             .nav-links {
                 gap: 20px;
+                justify-content: center;
+                text-align: center;
+                width: 100%;
             }
-            
-            .section {
-                padding: 60px 20px;
-            }
-            
-            .skills-grid,
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .contact-info {
-                flex-direction: column;
-                gap: 20px;
+            .navbar {
+                left: 50%;
+                transform: translateX(-50%);
+                width: 100%;
+                padding: 10px 0;
             }
         }
     </style>
@@ -449,7 +444,7 @@
             <div class="skill-card">
                 <div class="skill-icon">🔧</div>
                 <h3>Backend Development</h3>
-                <p>Ralavel, PHP, Javascript, Postman, PGAmin, Table plus</p>
+                <p>Laravel, PHP, Javascript, Postman, PgAdmin, TablePlus</p>
             </div>
             
             <div class="skill-card">
@@ -478,7 +473,7 @@
                     <p class="project-description">This website it can ask ai that it focus of business. </p>
                     <div class="tech-tags">
                         <span class="tech-tag">PHP</span>
-                        <vspan class="tech-tag">Ralavel</vspan>
+                        <vspan class="tech-tag">Laravel</vspan>
                         <span class="tech-tag">Tailwind</span>
                         <span class="tech-tag">Bootstrap</span>
                         <span class="tech-tag">CSS</span>
@@ -495,7 +490,7 @@
                 </div>
                 <div class="project-content">
                     <h3 class="project-title">Rabit School</h3>
-                    <p class="project-description">It just static website that have information of school.</p>
+                    <p class="project-description">A modern, responsive static website providing comprehensive information about the school, featuring a clean design, smooth navigation, and interactive elements to enhance user experience.</p>
                     <div class="tech-tags">
                         <span class="tech-tag">React</span>
                         <span class="tech-tag">Tailwind</span>
@@ -512,7 +507,7 @@
                 </div>
                 <div class="project-content">
                     <h3 class="project-title">Survey Form</h3>
-                    <p class="project-description">It just a website that survey student of WMDA.</p>
+                    <p class="project-description">A responsive web application that collects and visualizes student survey data for WMDA, featuring a clean design, interactive forms, and real-time results.</p>
                     <div class="tech-tags">
                         <span class="tech-tag">HTML</span>
                         <span class="tech-tag">CSS</span>
@@ -565,7 +560,7 @@
         </div>
         
     </section>
-    
+
     <script>
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
